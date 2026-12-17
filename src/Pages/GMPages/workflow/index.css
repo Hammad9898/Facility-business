@@ -1,0 +1,138 @@
+.workflow-container {
+  max-width: 1620px;
+  margin: 0 auto;
+  padding: 28px 24px 40px;
+}
+
+.workflow-content-row {
+  align-content: flex-start;
+}
+
+.workflow-page-heading {
+  position: relative;
+  padding-left: 14px;
+}
+
+.workflow-page-heading::before {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 0;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #23408e, #34c759);
+  content: "";
+}
+
+.workflow-page-heading__eyebrow {
+  display: block;
+  margin-bottom: 3px;
+  color: #758197;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.workflow-heading {
+  margin: 0;
+  color: var(--heading-subtitle);
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.workflow-accordion-column {
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+.workflow-service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.workflow-service-card {
+  display: flex;
+  min-height: 112px;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid #dce3ee;
+  border-radius: 16px;
+  background: var(--container-color);
+  color: var(--heading-subtitle);
+  text-align: left;
+  transition: border-color 160ms ease, box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.workflow-service-card:hover,
+.workflow-service-card:focus-visible {
+  border-color: #23408e;
+  box-shadow: 0 10px 24px rgba(35, 64, 142, 0.12);
+  outline: none;
+  transform: translateY(-2px);
+}
+
+.workflow-service-card--active {
+  border-color: #23408e;
+  background: linear-gradient(135deg, rgba(35, 64, 142, 0.1), rgba(52, 199, 89, 0.06));
+}
+
+.workflow-service-card__icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  place-items: center;
+  border-radius: 13px;
+  background: rgba(35, 64, 142, 0.1);
+  color: #23408e;
+}
+
+.workflow-service-card__content {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.workflow-service-card__content strong {
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.workflow-service-card__content small {
+  color: #758197;
+  font-size: 12px;
+}
+
+.workflow-service-card__arrow {
+  color: #758197;
+}
+
+.workflow-service-prompt {
+  margin-top: 18px;
+  padding: 18px 20px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 14px;
+  color: #758197;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .workflow-container {
+    padding: 20px 12px 30px;
+  }
+
+  .workflow-heading {
+    font-size: 22px;
+  }
+
+  .workflow-service-grid {
+    grid-template-columns: 1fr;
+  }
+}

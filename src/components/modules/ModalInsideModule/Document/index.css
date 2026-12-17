@@ -1,0 +1,53 @@
+.css-19kzrtu{
+padding: 0px !important;
+}
+.css-1gulhci-MuiButton-endIcon>*:nth-of-type(1){
+    font-size: 20px !important;
+}
+
+.documents-table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 97%;
+  margin: 26px auto 16px;
+}
+
+.documents-table-heading--stacked {
+  margin-top: 0;
+}
+
+.documents-table-paper {
+  width: 97%;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid #e4e7ec;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+}
+
+.documents-table-heading .MuiTypography-h6 {
+  color: #172033;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.documents-search-field {
+  width: min(100%, 340px);
+}
+
+.documents-search-field .MuiOutlinedInput-root {
+  border-radius: 10px;
+}
+
+@media (max-width: 767px) {
+  .documents-table-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .documents-search-field {
+    width: 100%;
+  }
+}

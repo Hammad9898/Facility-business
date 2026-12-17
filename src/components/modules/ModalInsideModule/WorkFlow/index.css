@@ -1,0 +1,103 @@
+.workflow-date {
+  font-size: var(--span-font) !important;
+  font-family: var(--regular-font) !important;
+  font-weight: 400 !important;
+  color: var(--heading-section) !important;
+}
+
+.workflow-para {
+  font-family: var(--bold-font);
+  font-weight: 300 !important;
+  font-size: var(--p-font);
+  color: var(--heading-subtitle);
+}
+.workflow-paragraph {
+  font-size: var(--p-font) !important;
+  font-family: var(--regular-font) !important;
+  font-weight: 400 !important;
+  color: var(--heading-subtitle) !important;
+  text-align: left !important;
+}
+.workflow-left-side {
+  border-left: 2px solid var(--border-color) !important;
+}
+
+.workflow-right-side {
+  border-right: 2px solid var(--border-color) !important;
+}
+.css-42pjvh-MuiPaper-root-MuiAccordion-root {
+  min-height: 40px !important;
+}
+.css-qkbjua-MuiPaper-root-MuiAccordion-root:last-of-type {
+  padding: 8px 14px !important;
+  min-height: 41px !important;
+  border-radius: 10px !important;
+}
+.css-so092v-MuiButtonBase-root-MuiAccordionSummary-root.Mui-expanded {
+  min-height: 41px !important;
+}
+.css-1n5g4ef-MuiPaper-root-MuiAccordion-root:last-of-type {
+  border-radius: 10px !important;
+}
+.css-bytu4e-MuiButtonBase-root-MuiAccordionSummary-root.Mui-expanded {
+  min-height: 41px !important;
+}
+.add-note {
+  background-color: #23408e !important;
+  color: #fff !important;
+  border-radius: 8px;
+  height: 40px;
+  font-weight: bold;
+  text-transform: none;
+}
+
+.workflow-required-mark {
+  color: #d32f2f;
+}
+
+.workflow-allocation-field .MuiInputLabel-root {
+  line-height: 1.2;
+}
+
+.workflow-allocation-field .MuiSelect-select {
+  min-height: 24px !important;
+  padding-top: 9px !important;
+  padding-bottom: 9px !important;
+}
+
+.workflow-allocation-field .MuiFormHelperText-root {
+  margin: 4px 0 0;
+  text-align: left;
+}
+
+.workflow-allocation-hint {
+  margin-top: 6px !important;
+  padding-left: 8px;
+  text-align: left;
+}
+
+@media (min-width: 992px) {
+  .workflow-layout {
+    height: max(360px, min(57vh, calc(100vh - 345px)));
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .workflow-scroll-column {
+    display: flex;
+    height: 100%;
+    min-height: 0;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .workflow-column-scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 8px;
+    scrollbar-gutter: stable;
+  }
+}

@@ -1,0 +1,300 @@
+.authentication-page {
+  display: flex;
+  height: 100vh;
+  margin: 0;
+}
+
+.breadcrum {
+  color: var(--heading-subtitle);
+  font-family: var(--semibold-font);
+  font-weight: 400;
+  font-size: var(--p-font);
+}
+
+.auth-card {
+  min-height: 28rem;
+  border-radius: 20px !important;
+  padding: 38px !important;
+  border: none !important;
+  z-index: 999 !important;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2) !important;
+  overflow-y: auto !important;
+}
+.already-title {
+  span {
+    color: var(--heading-minor);
+    text-decoration: underline;
+    font-family: var(--regular-font);
+    cursor: pointer;
+  }
+}
+.already-title {
+  font-family: var(--semibold-font);
+  color: var(--heading-subtitle);
+  font-size: var(--span-font);
+  margin-bottom: 0px;
+}
+.forget-title {
+  margin-top: 18px !important;
+  font-family: var(--regular-font);
+  font-weight: 400 !important;
+  color: #000 !important;
+  font-size: var(--span-font);
+}
+.forget-title a {
+  color: var(--primary-color);
+  text-decoration: underline;
+  cursor: pointer;
+}
+@media screen and (max-width: 992px) {
+  .cover-page {
+    display: none !important;
+  }
+  .authentication-page {
+    display: block !important;
+  }
+  .auth-card {
+    width: 100%;
+    max-width: 600px;
+    background-color: #fff;
+    border-radius: 20px !important;
+    padding: 1.5rem !important;
+    box-shadow: 0px 0px 20px 0px #0000000d;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .auth-card {
+    width: 100% !important;
+  }
+  .auth-card {
+    width: 100% !important;
+    box-shadow: 0px 0px 20px 0px #0000000d;
+    border-radius: 0px !important;
+  }
+}
+
+.from-desc {
+  font-family: var(--regular-font);
+  font-weight: 500 !important;
+  color: var(--para-color) !important;
+  font-size: var(--p-font);
+  margin-bottom: 20px !important;
+}
+
+.row-fullscreen {
+  height: 100vh;
+  margin: 0;
+}
+
+.cover-page {
+  overflow: hidden;
+}
+
+.auth-right {
+  height: 100vh;
+  overflow-y: auto;
+  background-color: #fff;
+  display: flex !important;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  background-image: url("../../assets//images/SigninLeft.png");
+  background-size: cover; /* Or use 'contain' if you don't want cropping */
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.auth-card > form {
+  overflow: visible;
+}
+
+.placeholder-image {
+  background-image: url("../../assets/images/placeholder.jpg");
+}
+.clickable-image.rotate {
+  animation: rotateAnimation 0.5s ease;
+}
+@keyframes rotateAnimation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.captcha-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 34px;
+  padding: 0 16px;
+}
+.captcha-container img {
+  width: 220px;
+  height: 65px;
+  object-fit: cover;
+}
+.captcha-container .refresh {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .captcha-container {
+    flex-direction: column;
+    margin-bottom: 24px;
+  }
+  .captcha-container img {
+    width: 150px;
+    height: 45px;
+  }
+  .captcha-container .refresh {
+    width: 24px;
+    height: 24px;
+  }
+  .captcha-container input {
+    max-width: 100%;
+  }
+}
+
+.signup-left {
+  background-image: url("../../assets/images/loginBg.png");
+  background-size: cover;
+    /* Or use 'contain' if you don't want cropping */
+  background-repeat: no-repeat;
+  height: 100%; /* Makes it dynamically fill the full screen */
+  width: 100%;
+  overflow: hidden;
+}
+@media screen and (max-width: 985px) {
+  .signup-left {
+    display: none;
+  }
+}
+
+.background-right {
+  background-image: url("../../assets/images/SigninLeft.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 695px;
+  width: 100% !important;
+  position: absolute;
+  bottom: 0px !important;
+}
+/* // new changes */
+
+.epza-text {
+  font-size: 200px;
+  font-weight: bold;
+  color: transparent;
+  -webkit-text-stroke: 4px gray;
+  text-transform: uppercase;
+  margin-left: 40px !important;
+}
+.marque-container {
+  position: absolute;
+  bottom: -50px;
+}
+
+.welcome-section {
+  margin-top: 15%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.welcome-para {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 300;
+  font-size: 28px;
+  line-height: 1.14; 
+  letter-spacing: 0;
+  color: #fff;
+  vertical-align: middle;
+  margin-top: 1rem;
+  padding-left: 3rem;
+  padding-right: 3rem;
+}
+.welcome-heading {
+  font-size: var(--welcome-heading) !important;
+  color: var(--heading-title) !important;
+  font-family: var(--bold-font);
+  font-weight: 700 !important;
+}
+.logo-title {
+  font-size: var(--span-font) !important;
+  color: var(--heading-section) !important;
+  font-family: var(--regular-font);
+}
+
+.from-title {
+  color: var(--heading-subtitle);
+  font-family: var(--bold-font);
+  font-size: var(--heading2-font);
+}
+.logo-desc {
+  font-size: var(--span-font) !important;
+  color: var(--heading-section) !important;
+  font-family: var(--semibold-font);
+}
+
+.entry-pass {
+  border: 2px solid var(--border-color) !important;
+}
+
+
+.break-title {
+  font-family: var(--semibold-font);
+  font-size: var(--p-font);
+  font-weight: 500;
+  color: var(--heading-subtitle);
+}
+.export-title {
+  font-family: var(--semibold-font);
+  font-size: var(--p-font);
+  font-weight: 500;
+  color: var(--heading-subtitle);
+  text-align: left !important;
+}
+.export-title-dark {
+  font-family: var(--semibold-font);
+  font-size: var(--p-font);
+  font-weight: 500;
+  color: #f6f6f6;
+  text-align: left !important;
+}
+
+.label-title {
+  font-size: var(--span-font);
+  font-family: var(--semibold-font);
+  color: var(--heading-subtitle);
+}
+
+.label-container {
+  height: 42px !important;
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px !important;
+}
+
+.logo-img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+.change-password {
+  font-family: var(--semibold-font);
+  font-weight: 400;
+  text-decoration: underline;
+  color: var(--heading-subtitle);
+  font-size: var(--p-font);
+}
+
+.password-section {
+  border-top: 1px solid var(--border-color); /* Top border */
+  border-bottom: 1px solid var(--border-color); /* Bottom border */
+  padding: 10px 0 14px 0; /* Add padding for spacing */
+}

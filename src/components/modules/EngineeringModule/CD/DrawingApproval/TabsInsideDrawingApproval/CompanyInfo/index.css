@@ -1,0 +1,24 @@
+.stepper-container{
+    background-color: var(--login-bg);
+    border-right: 2px solid  var(--border-color)
+}
+
+.stepper-card{
+    padding: 30px 16px !important;
+    border: none !important;
+    width: 100%;
+    height: auto;
+    box-shadow: none !important;
+    background-color: transparent !important;
+
+  }
+  .css-19kzrtu{
+    padding: 0px !important;
+  }
+
+  .stepper-data {
+    border-radius: 10px !important;
+    width: 100%;
+    border: none;
+}
+    

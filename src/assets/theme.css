@@ -1,0 +1,121 @@
+:root {
+  --body-color: #f6f6f6;
+  --header-bg: white;
+  --heading-title: #ffffff;
+  --heading-subtitle: #000000;
+  --heading-section: #666666;
+  --heading-minor: #1976d2;
+  --primary-btn-color: #23408e;
+  --maqrque-bg: #e5f2ff;
+  --avatar-color: rgb(35, 64, 142);
+  --border-color: #0000001a;
+  --para-color: rgba(0, 0, 0, 0.6);
+  --secondary-color: #ff9500;
+  --stepper-bg: rgba(0, 0, 0, 0.38);
+  --login-bg: #f6f6f6;
+  --footer-bg: #242424;
+  --side-log-bg: #e5f2ff05;
+  --activity-bg: #acacac;
+  --contact-bg: #e5f2ff;
+  --card-color: #ffffff;
+  --contact-color: #e5f2ff;
+  --investor-bg: #e5f2ff;
+  --side-bg: #e5f2ff;
+  --sidetext-color: rgb(35, 64, 142);
+
+  --border-line: #0000001a;
+  /* font family */
+  --bold-font: "OpenSans-Bold";
+  --semibold-font: "OpenSans-SemiBold";
+  --regular-font: "OpenSans-Regular";
+  --medium-font: "OpenSans-Medium";
+  /* font size */
+  --welcome-heading: 47px;
+  --heading1-font: 34px;
+  --heading2-font: 30px;
+  --heading3-font: 26px;
+  --heading4-font: 22px;
+  --heading5-font: 20px;
+  --heading6-font: 18px;
+  --p-font: 16px;
+  --span-font: 14px;
+  --small-font: 12px;
+  
+}
+
+.light {
+  --body-color: #f6f6f6;
+  --header-bg: white;
+
+  --heading-title: #ffffff;
+  --heading-subtitle: #000000;
+  --heading-section: #666666;
+  --heading-minor: #1976d2;
+  --primary-btn-color: #23408e;
+  --maqrque-bg: #e5f2ff;
+  --avatar-color: rgb(35, 64, 142);
+  --border-color: #0000001a;
+  --para-color: rgba(0, 0, 0, 0.6);
+  --secondary-color: #ff9500;
+  --stepper-bg: rgba(0, 0, 0, 0.38);
+  --login-bg: #f6f6f6;
+  --footer-bg: #242424;
+  --side-log-bg: #e5f2ff05;
+  --activity-bg: #acacac;
+  --contact-bg: #e5f2ff;
+  --border-color: rgba(0, 0, 0, 0.1);
+  --card-color: #ffffff;
+  --border-line: #0000001a;
+  --contact-color: #e5f2ff;
+  --investor-bg: #e5f2ff;
+  --side-bg: #e5f2ff;
+  --sidetext-color: rgb(35, 64, 142);
+
+  --bold-font: "OpenSans-Bold";
+  --semibold-font: "OpenSans-SemiBold";
+  --regular-font: "OpenSans-Regular";
+  --medium-font: "OpenSans-Medium";
+
+  /* --welcome-heading:47px;
+--heading1-font: 34px;
+--heading2-font: 30px;
+--heading3-font: 26px;
+--heading4-font: 22px;
+--heading5-font: 20px;
+--heading6-font: 18px;
+--p-font: 16px;
+--span-font: 14px;
+--small-font: 12px; */
+}
+
+.dark {
+  --body-color: #0f0f0f;
+  --header-bg: #1f1f1f;
+  --heading-title: #000000;
+  --heading-subtitle: #e3e3e3;
+  --heading-section: #ffffff66;
+  --heading-minor: #1976d2;
+  --primary-btn-color: #23408e;
+  --maqrque-bg: #1f1f1f;
+  --avatar-color: #adadad;
+  --border-color: #ffffff1a;
+  --para-color: #ffffff99;
+  --secondary-color: #ff9500;
+  --stepper-bg: rgba(0, 0, 0, 0.38);
+  --login-bg: #0f0f0f;
+  --footer-bg: #242424;
+  --side-log-bg: #e5f2ff05;
+  --activity-bg: #acacac;
+  --contact-bg: #e5f2ff;
+  --card-color: #1f1f1f;
+  --border-line: #ffffff1a;
+  --contact-color: #0f0f0f;
+  --side-bg: #2f2e2e;
+  --sidetext-color: #e3e3e3;
+
+  --investor-bg: #0f0f0f;
+  --bold-font: "OpenSans-Bold";
+  --semibold-font: "OpenSans-SemiBold";
+  --regular-font: "OpenSans-Regular";
+  --medium-font: "OpenSans-Medium";
+}

@@ -1,0 +1,43 @@
+@media (max-width: 767.98px) {
+
+    .formMetaPill-1 {
+        padding: 0;
+        padding-right: 22px;
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+        padding-left: 10px;
+        padding-top: 15px;
+    }
+}
+
+@media (min-width: 768px) {
+
+    .formMetaPill-1 {
+        padding: 0;
+        padding-right: 22px;
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+        padding-left: 10px;
+        padding-top: 15px;
+    }
+
+}
+
+@media (min-width: 992px) {
+
+    .formMetaPill-1 {
+        padding: 0;
+        padding-right: 22px;
+        width: 50%;
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+        padding-left: 10px;
+     
+    }
+
+}

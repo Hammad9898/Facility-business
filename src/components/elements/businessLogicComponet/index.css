@@ -1,0 +1,286 @@
+.css-c054n6-MuiDataGrid-footerContainer {
+  padding-bottom: 0 !important;
+}
+#application-type-label {
+  width: 407;
+  height: 52;
+  opacity: 1;
+  border-radius: Corner/Small;
+  padding-right: 14px;
+  padding-left: 14px;
+  border-width: 1px;
+}
+.css-1tktgsa-MuiPaper-root-MuiPopover-paper-MuiMenu-paper {
+  box-shadow: none !important;
+  margin-top: 8px !important;
+  border: 2px solid #e0e0e0 !important;
+  border-radius: 4px !important;
+}
+.css-eqc3kq-MuiFormControl-root-MuiPickersTextField-root{
+  border-radius: 10px !important;
+}
+.css-yb1x71-MuiPickersInputBase-root-MuiPickersOutlinedInput-root{
+  border-radius: 8px !important;
+}
+
+.dashboard-accordion.MuiAccordion-root {
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 14px !important;
+  background: var(--card-color);
+  box-shadow: 0 3px 12px rgba(22, 41, 80, 0.045);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.dashboard-accordion.MuiAccordion-root::before {
+  display: none;
+}
+
+.dashboard-accordion.MuiAccordion-root:hover {
+  border-color: rgba(35, 64, 142, 0.28);
+  box-shadow: 0 8px 24px rgba(22, 41, 80, 0.08);
+  transform: translateY(-1px);
+}
+
+.dashboard-accordion.MuiAccordion-root.Mui-expanded {
+  margin: 0 !important;
+  border-color: rgba(35, 64, 142, 0.35);
+  box-shadow: 0 10px 28px rgba(22, 41, 80, 0.09);
+}
+
+.dashboard-accordion__summary.MuiAccordionSummary-root {
+  min-height: 62px;
+  padding: 0 20px;
+}
+
+.dashboard-accordion__summary.MuiAccordionSummary-root.Mui-expanded {
+  min-height: 62px;
+}
+
+.dashboard-accordion__summary .MuiAccordionSummary-content,
+.dashboard-accordion__summary .MuiAccordionSummary-content.Mui-expanded {
+  margin: 10px 0;
+}
+
+.dashboard-accordion__heading {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.dashboard-accordion__leading-icon {
+  width: 38px;
+  height: 38px;
+  margin-right: 14px;
+  padding: 8px;
+  border-radius: 10px;
+  background: rgba(35, 64, 142, 0.08);
+  object-fit: contain;
+}
+
+.dashboard-accordion .accordain-title {
+  margin-right: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.dashboard-accordion__badge {
+  display: inline-flex;
+  width: 30px;
+  height: 30px;
+}
+
+.dashboard-accordion__badge .MuiBadge-badge {
+  position: static;
+  transform: none;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 3px 8px rgba(52, 199, 89, 0.22);
+}
+
+.dashboard-accordion__summary .MuiAccordionSummary-expandIconWrapper {
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: rgba(35, 64, 142, 0.07);
+  transition: transform 0.25s ease, background-color 0.2s ease;
+}
+
+.dashboard-accordion__details.MuiAccordionDetails-root {
+  padding: 22px 20px 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+.dashboard-filters {
+  margin-bottom: 20px;
+}
+
+.dashboard-filter .MuiOutlinedInput-root,
+.dashboard-filter__control.MuiOutlinedInput-root {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.dashboard-filter .MuiOutlinedInput-notchedOutline,
+.dashboard-filter__control .MuiOutlinedInput-notchedOutline {
+  border-color: #d7dde7;
+}
+
+.dashboard-filter .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline,
+.dashboard-filter__control:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #8fa4c7;
+}
+
+.dashboard-filter .MuiOutlinedInput-root.Mui-focused,
+.dashboard-filter__control.Mui-focused {
+  box-shadow: 0 0 0 3px rgba(35, 64, 142, 0.1);
+}
+
+.dashboard-filter .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline,
+.dashboard-filter__control.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #23408e;
+  border-width: 1px;
+}
+
+.dashboard-filter--search .MuiInputAdornment-root {
+  margin-right: 8px;
+}
+
+.dashboard-filter--search .MuiIconButton-root {
+  padding: 4px;
+  cursor: default;
+}
+
+.dashboard-filter input,
+.dashboard-filter .MuiSelect-select {
+  font-size: 15px;
+}
+
+.dashboard-table.MuiPaper-root {
+  overflow: hidden;
+  border: 1px solid #e1e6ee;
+  border-radius: 13px;
+  background: var(--card-color);
+  box-shadow: 0 5px 18px rgba(22, 41, 80, 0.055);
+}
+
+.dashboard-data-grid.MuiDataGrid-root {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--heading-subtitle);
+}
+
+.dashboard-data-grid .MuiDataGrid-columnHeaders {
+  border-bottom: 1px solid #dfe4ec;
+  background: var(--body-color);
+}
+
+.dashboard-data-grid .MuiDataGrid-columnHeaderTitle {
+  color: var(--heading-subtitle);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.dashboard-data-grid .MuiDataGrid-columnSeparator {
+  color: #dfe4ec;
+}
+
+.dashboard-data-grid .MuiDataGrid-row {
+  transition: background-color 0.18s ease;
+}
+
+.dashboard-data-grid .MuiDataGrid-row:hover {
+  background-color: rgba(35, 64, 142, 0.035);
+}
+
+.dashboard-data-grid .MuiDataGrid-cell {
+  border-color: #e8ebf0;
+  font-size: 14px;
+}
+
+.dashboard-data-grid .MuiDataGrid-cell:focus,
+.dashboard-data-grid .MuiDataGrid-columnHeader:focus {
+  outline: none;
+}
+
+.dashboard-status-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.dashboard-action-button.MuiButton-root {
+  height: 36px !important;
+  min-width: 96px;
+  padding: 0 14px !important;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.dashboard-action-button .MuiButton-endIcon {
+  margin-left: 7px;
+  margin-right: -3px;
+}
+
+.dashboard-table-footer.MuiDataGrid-footerContainer {
+  min-height: 58px;
+  padding: 0 8px;
+  border-top: 0;
+  background: var(--body-color);
+}
+
+.dashboard-table-footer__count .MuiTypography-root {
+  color: #5d6879;
+  font-size: 13px;
+}
+
+.dashboard-table-footer .MuiTablePagination-root {
+  color: #3d4858;
+}
+
+@media (max-width: 767px) {
+  .dashboard-accordion__summary.MuiAccordionSummary-root {
+    min-height: 58px;
+    padding: 0 12px;
+  }
+
+  .dashboard-accordion__leading-icon {
+    width: 34px;
+    height: 34px;
+    margin-right: 10px;
+  }
+
+  .dashboard-accordion .accordain-title {
+    margin-right: 10px;
+    font-size: 14px;
+  }
+
+  .dashboard-accordion__details.MuiAccordionDetails-root {
+    padding: 16px 12px;
+  }
+
+  .dashboard-filters {
+    margin-bottom: 14px;
+  }
+
+  .dashboard-table-footer.MuiDataGrid-footerContainer {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 10px 8px 4px;
+  }
+
+  .dashboard-table-footer .MuiTablePagination-root {
+    width: 100%;
+  }
+}

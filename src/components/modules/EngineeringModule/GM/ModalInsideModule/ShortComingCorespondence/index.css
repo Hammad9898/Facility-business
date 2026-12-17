@@ -1,0 +1,11 @@
+.editor-wrapper {
+    border: 2px solid #ddd; /* Adds a border to the wrapper */
+    border-radius: 5px; /* Optional: rounds the corners */
+    padding: 10px;
+  
+  }
+
+  .editor-main {
+    min-height: 200px; 
+    width: 100%;
+  }

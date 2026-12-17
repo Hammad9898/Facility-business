@@ -1,0 +1,91 @@
+.shortcoming-history-section {
+  margin-top: 24px;
+}
+
+.shortcoming-history-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.shortcoming-history-heading .MuiTypography-h6 {
+  color: #172033;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.shortcoming-history-heading .MuiTypography-body2 {
+  color: #667085;
+}
+
+.shortcoming-history-count {
+  color: #475467;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+.shortcoming-history-table {
+  overflow: hidden;
+  border: 1px solid #e4e7ec;
+  border-radius: 14px !important;
+}
+
+.shortcoming-history-table .MuiDataGrid-root {
+  border: 0;
+}
+
+.shortcoming-history-table .MuiDataGrid-columnHeaders {
+  background: #f7f8fa;
+}
+
+.shortcoming-history-table .MuiDataGrid-columnHeaderTitle {
+  color: #344054;
+  font-weight: 700;
+}
+
+.shortcoming-history-awaiting {
+  margin-top: 4px !important;
+  color: #b54708;
+  font-size: 11px !important;
+}
+
+.shortcoming-letter-dialog-content {
+  min-height: 65vh;
+}
+
+.shortcoming-letter-frame {
+  width: 100%;
+  min-height: 62vh;
+  border: 0;
+  background: #fff;
+}
+
+.shortcoming-request-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.shortcoming-response-document {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px;
+  border: 1px solid #e4e7ec;
+  border-radius: 10px;
+}
+
+@media (max-width: 767px) {
+  .shortcoming-history-heading,
+  .shortcoming-response-document {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .shortcoming-request-details {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,53 @@
+.side-log{
+    background-color: var(--login-bg);
+    padding: 10px;
+    border-bottom: 2px solid var(--border-color) !important;
+}
+
+.side-log{
+    span{
+        color: var(--heading-subtitle);
+        font-family: var(--regular-font);
+        font-weight: 600;
+        font-size: var(--p-font);
+    }
+}
+
+.side-log-iocn{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    object-fit: contain;
+}
+
+.avtar-date{
+    color: var(--heading-section);
+    font-family: var(--regular-font);
+    font-weight: 400;
+    font-size: var(--span-font);
+}
+
+.side-log-para{
+    color: var(--heading-subtitle);
+    font-family: var(--regular-font);
+    font-weight: 400;
+    font-size: var(--span-font);
+}
+
+.side-log-body {
+    background-color: var(--card-color) !important;
+    overflow: hidden;
+}
+.side-log-icon {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    object-fit: contain;
+}
+
+
+.side-card{
+    border: 2px solid var(--border-color) !important;
+background-color: var(--card-color) !important;
+}
+

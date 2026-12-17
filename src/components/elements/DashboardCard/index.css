@@ -1,0 +1,88 @@
+/* Top-right circle */
+.dashboard-card::before {
+  content: "";
+  position: absolute;
+  top: -40px; /* Moves the circle upwards */
+  right: -40px; /* Moves the circle to the right */
+  width: 120px;
+  height: 120px;
+  background-color: var(--circle-color);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+/* Bottom-left circle */
+.dashboard-card::after {
+  content: "";
+  position: absolute;
+  bottom: -70px;
+  left: -60px;
+  width: 130px;
+  height: 115px;
+  background-color: var(--circle-color);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.dashboard-card {
+  border: none;
+  border-radius: 10px !important;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1) !important;
+  padding: 14px;
+  position: relative !important;
+  z-index: 9;
+  height: 150px !important;
+  background-color: var(--card-color) !important;
+}
+
+.dashboard-title {
+  color: var(--heading-subtitle);
+  font-family: var(--semibold-font);
+  font-weight: 500;
+  font-size: var(--span-font);
+  display: flex;
+  align-items: center;
+}
+
+.img-bg {
+  border-radius: 50%;
+  padding: 6px;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard-subtitle {
+  color: #68098b;
+  font-family: var(--bold-font);
+  font-size: var(--heading2-font);
+  font-weight: 700;
+}
+
+.dashboard-desc {
+  color: var(--para-color);
+  font-family: var(--regular-font);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.card-purple {
+  --circle-color: rgba(175, 82, 222, 0.1); /* Purple */
+}
+
+.card-blue {
+  --circle-color: rgba(50, 173, 230, 0.05); /* Light Blue */
+}
+
+.card-green {
+  --circle-color: rgba(52, 199, 89, 0.05); /* Green */
+}
+
+.card-orange {
+  --circle-color: rgba(255, 149, 0, 0.05); /* Orange */
+}
+.card-cyan {
+  --circle-color: rgba(81, 184, 231, 0.05); /* Cyan */
+}

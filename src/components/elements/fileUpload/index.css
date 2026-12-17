@@ -1,0 +1,36 @@
+.upload-label {
+  color: var(--para-color);
+  font-family: var(--regular-font);
+  font-size: var(--small-font);
+}
+
+.css-qwujcl {
+  margin-top: 0px !important;
+}
+
+.upload-size {
+  color: var(--para-color);
+  font-family: var(--semibold-font);
+  font-size: 12px;
+}
+
+.upload-drag {
+  color: var(--para-color);
+  font-family: var(--semibold-font);
+  font-size: 12px;
+  margin-bottom: 4px !important;
+  color: var(--heading-subtitle);
+}
+
+.file-upload {
+  border: 2px solid var(--border-color) !important;
+  border-radius: 8px !important;
+}
+
+
+.multi-file-actions{
+  border: 1px solid var(--border-color);
+}
+.css-556ljl-MuiButtonBase-root-MuiIconButton-root{
+  box-shadow: 0 0 0 0 transparent !important;
+}

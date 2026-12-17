@@ -1,0 +1,200 @@
+.initial-scrutiny-panel {
+  width: 100%;
+  padding: 12px 24px 28px;
+}
+
+.initial-scrutiny-fields {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+  padding: 22px 24px;
+  border: 1px solid #e4e7ec;
+  border-radius: 14px;
+  background: #f8fafc;
+}
+
+.initial-scrutiny-fields > .MuiFormControl-root:first-child {
+  grid-column: span 4;
+  align-self: start;
+}
+
+.initial-scrutiny-remarks {
+  grid-column: span 8;
+}
+
+.initial-scrutiny-fields .MuiOutlinedInput-root {
+  border-radius: 10px;
+  background: #fff;
+}
+
+.initial-scrutiny-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 18px;
+  padding: 0 2px;
+}
+
+.initial-scrutiny-heading .MuiTypography-h6 {
+  color: #172033;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.initial-scrutiny-heading .MuiTypography-body2 {
+  margin-top: 2px;
+  color: #667085;
+}
+
+.initial-scrutiny-alert {
+  margin-bottom: 14px;
+  border-radius: 10px !important;
+}
+
+.initial-scrutiny-alert--below-table {
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+.initial-scrutiny-table {
+  overflow: hidden;
+  border: 1px solid #e4e7ec;
+  border-radius: 14px !important;
+}
+
+.initial-scrutiny-table .MuiDataGrid-root {
+  border: 0;
+}
+
+.initial-scrutiny-table .MuiDataGrid-columnHeaders {
+  border-bottom: 1px solid #e4e7ec;
+  background: #f7f8fa;
+}
+
+.initial-scrutiny-table .MuiDataGrid-columnHeaderTitle {
+  color: #344054;
+  font-weight: 700;
+}
+
+.initial-scrutiny-table .MuiDataGrid-row:nth-of-type(even) {
+  background: #fbfcfd;
+}
+
+.initial-scrutiny-table .MuiDataGrid-row:hover {
+  background: #f4f7fc;
+}
+
+.initial-scrutiny-table .MuiDataGrid-cell {
+  display: flex;
+  align-items: center;
+  padding-right: 16px;
+  padding-left: 16px;
+  border-color: #eaecf0;
+}
+
+.initial-scrutiny-table .MuiDataGrid-columnHeader {
+  padding-right: 16px;
+  padding-left: 16px;
+}
+
+.initial-scrutiny-table .MuiDataGrid-footerContainer {
+  min-height: 56px;
+  border-color: #e4e7ec;
+  background: #fff;
+}
+
+.initial-scrutiny-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.scrutiny-checklist-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.scrutiny-checklist-name .MuiTypography-root {
+  overflow: hidden;
+  color: #273142;
+  font-size: 14px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.scrutiny-chip.MuiChip-root {
+  height: 23px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.scrutiny-chip--mandatory.MuiChip-root {
+  background: #fff1f0;
+  color: #b42318;
+}
+
+.scrutiny-chip--optional.MuiChip-root {
+  background: #f2f4f7;
+  color: #667085;
+}
+
+.scrutiny-finding-field .MuiOutlinedInput-root {
+  border-radius: 8px;
+  background: #fff;
+}
+
+.initial-scrutiny-panel .MuiInputBase-root.Mui-disabled {
+  background: #f2f4f7;
+}
+
+.initial-scrutiny-panel .MuiInputBase-input.Mui-disabled,
+.initial-scrutiny-panel .MuiInputBase-inputMultiline.Mui-disabled {
+  -webkit-text-fill-color: #344054;
+}
+
+.initial-scrutiny-panel .MuiCheckbox-root.Mui-disabled.Mui-checked {
+  color: #2e7d32;
+}
+
+@media (max-width: 900px) {
+  .initial-scrutiny-panel {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .initial-scrutiny-fields {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .initial-scrutiny-fields > .MuiFormControl-root:first-child,
+  .initial-scrutiny-remarks {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 767px) {
+  .initial-scrutiny-panel {
+    padding: 8px 12px 20px;
+  }
+
+  .initial-scrutiny-fields {
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .initial-scrutiny-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,220 @@
+.invoice-page {
+  max-width: 1620px;
+  margin: 0 auto;
+  padding: 28px 24px 40px;
+}
+
+.invoice-page__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.invoice-page__heading {
+  position: relative;
+  padding-left: 16px;
+}
+
+.invoice-page__heading::before {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 0;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #23408e, #34a853);
+  content: "";
+}
+
+.invoice-page__eyebrow {
+  display: block;
+  margin-bottom: 4px;
+  color: #758197;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.invoice-page h1 {
+  margin: 0 0 5px;
+  color: var(--heading-subtitle);
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.invoice-page__total.MuiPaper-root {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 190px;
+  padding: 12px 18px;
+  border-color: var(--border-color);
+  border-radius: 14px;
+  background:
+    linear-gradient(135deg, rgba(35, 64, 142, 0.07), rgba(52, 168, 83, 0.06)),
+    var(--card-color);
+}
+
+.invoice-page__total-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: #fff;
+  background: #23408e;
+}
+
+.invoice-page__panel.MuiPaper-root {
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  background: var(--card-color);
+  box-shadow: 0 14px 34px rgba(15, 35, 70, 0.07);
+}
+
+.invoice-page__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 22px 14px;
+}
+
+.invoice-page__search {
+  width: min(100%, 520px);
+}
+
+.invoice-page__search .MuiOutlinedInput-root {
+  min-height: 46px;
+  border-radius: 12px;
+  background: var(--body-color);
+}
+
+.invoice-page__tabs {
+  min-height: 48px;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.invoice-page__tabs .MuiTab-root {
+  min-height: 48px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: none;
+}
+
+.invoice-page__grid {
+  width: 100%;
+  height: 570px;
+}
+
+.invoice-page__grid .MuiDataGrid-root {
+  border: 0;
+  color: var(--heading-subtitle);
+  background: var(--card-color);
+}
+
+.invoice-page__grid .MuiDataGrid-columnHeaders {
+  border-bottom: 1px solid var(--border-color);
+  color: var(--heading-subtitle);
+  background: rgba(35, 64, 142, 0.055);
+}
+
+.invoice-page__grid .MuiDataGrid-columnHeaderTitle {
+  font-family: var(--semibold-font);
+  font-size: 13px;
+}
+
+.invoice-page__grid .MuiDataGrid-row:hover {
+  background: rgba(35, 64, 142, 0.035);
+}
+
+.invoice-page__grid .MuiDataGrid-cell,
+.invoice-page__grid .MuiDataGrid-footerContainer {
+  border-color: var(--border-color);
+}
+
+.invoice-table__stacked-cell {
+  display: flex;
+  min-width: 0;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.invoice-table__stacked-cell > * {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.invoice-table__status.MuiChip-root {
+  height: 28px;
+  border-radius: 8px;
+  font-family: var(--semibold-font);
+}
+
+.invoice-table__action.MuiButton-root {
+  min-width: 104px;
+  border-radius: 9px;
+  background: #23408e;
+  box-shadow: none;
+  text-transform: none;
+}
+
+.invoice-table__action.MuiButton-root:hover {
+  background: #1b3477;
+  box-shadow: 0 7px 16px rgba(35, 64, 142, 0.22);
+}
+
+.invoice-table__action .MuiButton-endIcon svg {
+  font-size: 13px;
+}
+
+.invoice-page__alert {
+  margin: 20px;
+}
+
+@media (max-width: 767px) {
+  .invoice-page {
+    padding: 20px 12px 30px;
+  }
+
+  .invoice-page__header {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .invoice-page h1 {
+    font-size: 24px;
+  }
+
+  .invoice-page__total.MuiPaper-root {
+    width: 100%;
+  }
+
+  .invoice-page__toolbar {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .invoice-page__search {
+    width: 100%;
+  }
+
+  .invoice-page__toolbar .MuiButton-root {
+    min-height: 44px;
+  }
+
+  .invoice-page__grid {
+    height: 540px;
+  }
+}

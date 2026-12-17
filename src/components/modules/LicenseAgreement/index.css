@@ -1,0 +1,121 @@
+.license-agreement-dialog__paper {
+  height: min(92vh, 920px);
+  max-height: 92vh;
+  overflow: hidden;
+}
+
+.license-agreement-dialog__tabs {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 0 24px;
+  border-bottom: 1px solid #e4e7ec;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+}
+
+.license-agreement,
+.license-agreement__loading {
+  min-height: 54vh;
+}
+
+.license-agreement {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 100% 0, rgba(35, 64, 142, 0.07), transparent 32%),
+    #ffffff;
+}
+
+.license-agreement__loading {
+  display: grid;
+  place-items: center;
+}
+
+.license-agreement__heading,
+.license-agreement__file-row,
+.license-agreement__save-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.license-agreement__form-card {
+  display: grid;
+  gap: 22px;
+  padding: 22px;
+  border-color: #e4e7ec !important;
+  border-radius: 14px !important;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.045);
+}
+
+.license-agreement__form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.license-agreement__detail {
+  min-width: 0;
+  padding: 15px 16px;
+  border: 1px solid #e4e7ec;
+  border-radius: 10px;
+  background: #f8fafc;
+  overflow-wrap: anywhere;
+}
+
+.license-agreement__file-row {
+  padding: 18px;
+  border: 1px dashed #b9c4d6;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.license-agreement__save-row {
+  justify-content: flex-end;
+  padding-top: 2px;
+}
+
+.license-agreement__completion {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding: 18px;
+  border-color: #b7e0c2 !important;
+  border-radius: 12px !important;
+  background: #f3fbf5 !important;
+}
+
+@media (max-width: 900px) {
+  .license-agreement__form-grid,
+  .license-agreement__completion {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .license-agreement-dialog__tabs,
+  .license-agreement {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .license-agreement__heading,
+  .license-agreement__file-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .license-agreement__file-row .MuiStack-root,
+  .license-agreement__file-row .MuiButton-root,
+  .license-agreement__save-row .MuiButton-root {
+    width: 100%;
+  }
+
+  .license-agreement__form-card {
+    padding: 14px;
+  }
+}

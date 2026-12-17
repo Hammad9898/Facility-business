@@ -1,0 +1,24 @@
+.investor-card{
+    background-color: var(--side-bg) !important;
+    border-radius: 10px;
+    padding: 10px;
+    border-left: 8px solid var(--avatar-color);
+}
+
+.investor-card-title{
+    color: var(--heading-subtitle);
+    font-family: var(--reuglar-font);
+    font-weight: 600;
+    font-size: var(--span-font);
+    line-height: 20px !important;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; 
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.file-input, .circle-chevron{
+    width: 25px !important;
+    height: 25px !important;
+}

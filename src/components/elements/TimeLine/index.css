@@ -1,0 +1,18 @@
+.vertical-line {
+  width: 4px;
+  height: 100%;
+  background-color: #00c7be !important;
+  margin-top: 10px !important;
+  border-radius: 20px;
+}
+.status {
+  font-size: var(--span-font) !important;
+  font-weight: 500 !important;
+  padding: 4px 8px;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+.icon-circle {
+  padding: 10px;
+}

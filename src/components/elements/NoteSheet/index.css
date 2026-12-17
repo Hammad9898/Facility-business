@@ -1,0 +1,32 @@
+.note-sheet-card {
+  margin-top: 10px;
+  padding: 14px;
+  border: 1px solid #f2e5d5;
+  border-radius: 10px;
+  background: #fff9f1;
+  box-shadow: 0 3px 10px rgba(123, 88, 43, 0.05);
+}
+
+.note-sheet-card__title.MuiTypography-root {
+  margin-bottom: 10px;
+  color: #5b6472;
+  font-weight: 700;
+}
+
+.note-sheet-card__meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-bottom: 7px;
+}
+
+.note-sheet-card__description.MuiTypography-root {
+  margin-top: 2px;
+}
+
+@media (max-width: 575px) {
+  .note-sheet-card__meta {
+    flex-direction: column;
+  }
+}

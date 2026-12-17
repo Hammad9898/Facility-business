@@ -1,0 +1,13 @@
+.payment-span{
+    font-family: var(--regular-font);
+    font-size: var(--span-font);
+    line-height: 1.5;
+    font-weight: 500;
+    color: dimgray;
+}
+.payment-para{
+    font-family: var(--regular-font);
+    font-size: var(--span-font);
+    line-height: 1.5;
+    font-weight: 600;
+}

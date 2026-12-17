@@ -1,0 +1,129 @@
+.upload-title {
+  color: var(--heading-subtitle);
+  font-family: var(--regular-font);
+  font-weight: 600;
+  font-size: var(--p-font);
+  margin-bottom: 10px !important;
+}
+.upload-title-dark {
+  color: #f6f6f6;
+  font-family: var(--regular-font);
+  font-weight: 600;
+  font-size: var(--p-font);
+  margin-bottom: 10px !important;
+}
+.add-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  background-color: #23408e;
+  border-radius: 8px;
+  padding: 8px 20px;
+}
+.add-row:hover {
+  background-color: #1d3572;
+}
+
+.IORDetalsCol {
+  flex: 5 1 16% !important;
+}
+.IORDetalsCol:last-child {
+  flex: 8 1 9% !important;
+}
+@media screen and (max-width: 1024px) {
+  .IORDetalsCol {
+    flex: 1 1 30% !important; /* ~3 per row with some spacing */
+  }
+}
+@media screen and (max-width: 768px) {
+  .IORDetalsCol {
+    flex: 1 1 45% !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .IORDetalsCol {
+    flex: 1 1 100% !important;
+  }
+}
+
+.InputGoodsDetailsCol {
+  flex: 1 1 12.28% !important;
+}
+.InputGoodsDetailsCol:last-child {
+  flex: 8 1 12% !important;
+}
+/* Tablet (e.g., 3 columns per row) */
+@media screen and (max-width: 1024px) {
+  .InputGoodsDetailsCol {
+    flex: 1 1 25% !important;
+  }
+  .InputGoodsDetailsCol:last-child {
+    flex: 1 1 30% !important;
+  }
+}
+
+/* Mobile (e.g., 2 columns per row) */
+@media screen and (max-width: 768px) {
+  .InputGoodsDetailsCol {
+    flex: 1 1 45% !important;
+  }
+}
+
+/* Extra small devices: full width */
+@media screen and (max-width: 480px) {
+  .InputGoodsDetailsCol {
+    flex: 1 1 100% !important;
+  }
+}
+
+/* 🖥️ Desktop (≥1025px) — 8 columns */
+.InputOutputRatioDetailsCol {
+  flex: 1 1 12.5% !important; /* 100 / 8 */
+}
+
+.InputOutputRatioDetailsCol:last-child {
+  flex: 1 1 12% !important;
+}
+
+/* 💻 Tablet (≤ 1024px) — 3 per row */
+@media screen and (max-width: 1024px) {
+  .InputOutputRatioDetailsCol {
+    flex: 1 1 30% !important;
+  }
+
+  .InputOutputRatioDetailsCol:last-child {
+    flex: 1 1 30% !important;
+  }
+}
+
+/* 📱 Mobile (≤ 768px) — 2 per row */
+@media screen and (max-width: 768px) {
+  .InputOutputRatioDetailsCol {
+    flex: 1 1 45% !important;
+  }
+
+  .InputOutputRatioDetailsCol:last-child {
+    flex: 1 1 45% !important;
+  }
+}
+
+/* 📳 Extra small devices (≤ 480px) — 1 per row */
+@media screen and (max-width: 480px) {
+  .InputOutputRatioDetailsCol {
+    flex: 1 1 100% !important;
+  }
+
+  .InputOutputRatioDetailsCol:last-child {
+    flex: 1 1 100% !important;
+  }
+}
+
+
+.IORDetalsCol2 {
+  flex: 5 1 12% !important;
+}
+.IORDetalsCol2:last-child {
+  flex: 8 1 9% !important;
+}

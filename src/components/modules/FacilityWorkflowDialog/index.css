@@ -1,0 +1,335 @@
+.facility-workflow-dialog .MuiDialog-paper {
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--card-color);
+}
+
+.facility-workflow-dialog__header.MuiDialogTitle-root {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 22px 26px 18px;
+  background: linear-gradient(135deg, rgba(35, 64, 142, 0.1), rgba(52, 199, 89, 0.05));
+}
+
+.facility-workflow-dialog__header span,
+.facility-workflow-dialog__section-heading span {
+  color: #66748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.facility-workflow-dialog__header h2 {
+  margin: 4px 0;
+  color: var(--heading-subtitle);
+  font-size: 22px;
+}
+
+.facility-workflow-dialog__header p {
+  margin: 0;
+  color: #66748b;
+  font-size: 13px;
+}
+
+.facility-workflow-dialog__tabs {
+  padding: 0 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.facility-workflow-dialog__tabs .MuiTab-root {
+  min-height: 58px;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.facility-workflow-dialog__content.MuiDialogContent-root {
+  min-height: 430px;
+  padding: 26px;
+}
+
+.facility-workflow-dialog__section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.facility-workflow-dialog__section-heading h3 {
+  margin: 4px 0 0;
+  color: var(--heading-subtitle);
+  font-size: 18px;
+}
+
+.facility-workflow-dialog__status {
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.12);
+  color: #a16207 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.facility-workflow-dialog__info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.facility-workflow-dialog__info-item {
+  min-width: 0;
+  padding: 15px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--body-color);
+}
+
+.facility-workflow-dialog__info-item span {
+  display: block;
+  margin-bottom: 6px;
+  color: #758197;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.facility-workflow-dialog__info-item strong {
+  overflow-wrap: anywhere;
+  color: var(--heading-subtitle);
+  font-size: 14px;
+}
+
+.facility-workflow-dialog__documents-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+}
+
+.facility-workflow-dialog__documents-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  color: var(--heading-subtitle);
+}
+
+.facility-workflow-dialog__documents-table th {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--body-color);
+  color: #66748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.facility-workflow-dialog__documents-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.facility-workflow-dialog__documents-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.facility-workflow-dialog__documents-table tbody tr:hover {
+  background: rgba(35, 64, 142, 0.025);
+}
+
+.facility-workflow-dialog__document-name {
+  display: flex;
+  min-width: 210px;
+  align-items: center;
+  gap: 12px;
+}
+
+.facility-workflow-dialog__document-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 10px;
+  background: rgba(35, 64, 142, 0.09);
+  color: #23408e;
+}
+
+.facility-workflow-dialog__document-name strong {
+  color: var(--heading-subtitle);
+  font-size: 14px;
+}
+
+.facility-workflow-dialog__document-status {
+  color: #16854b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.facility-workflow-dialog__workflow {
+  display: grid;
+  min-height: 390px;
+  grid-template-columns: minmax(280px, 1.15fr) minmax(250px, 1fr) minmax(230px, 0.9fr);
+}
+
+.facility-workflow-dialog__workflow > div {
+  min-width: 0;
+  padding: 4px 22px 12px;
+}
+
+.facility-workflow-dialog__workflow > div:first-child {
+  padding-left: 0;
+}
+
+.facility-workflow-dialog__workflow > div:last-child {
+  padding-right: 0;
+}
+
+.facility-workflow-dialog__workflow > div + div {
+  border-left: 1px solid var(--border-color);
+}
+
+.facility-workflow-dialog__column-heading {
+  margin-bottom: 18px;
+}
+
+.facility-workflow-dialog__column-heading span {
+  color: #758197;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.facility-workflow-dialog__column-heading h3 {
+  margin: 4px 0 0;
+  color: var(--heading-subtitle);
+  font-size: 17px;
+}
+
+.facility-workflow-dialog__workflow-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.facility-workflow-dialog__form-hint {
+  margin: 0;
+  color: #758197;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.facility-workflow-dialog__note-card {
+  margin-bottom: 12px;
+  padding: 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--body-color);
+}
+
+.facility-workflow-dialog__note-card strong,
+.facility-workflow-dialog__timeline-item strong {
+  display: block;
+  color: var(--heading-subtitle);
+  font-size: 13px;
+}
+
+.facility-workflow-dialog__note-card small,
+.facility-workflow-dialog__timeline-item small {
+  display: block;
+  margin-top: 4px;
+  color: #758197;
+  font-size: 10px;
+}
+
+.facility-workflow-dialog__note-card p {
+  margin: 9px 0 0;
+  color: #596579;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.facility-workflow-dialog__timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  gap: 10px;
+  min-height: 86px;
+}
+
+.facility-workflow-dialog__timeline-item::before {
+  position: absolute;
+  top: 16px;
+  bottom: -2px;
+  left: 6px;
+  width: 2px;
+  background: #d7deea;
+  content: "";
+}
+
+.facility-workflow-dialog__timeline-item:last-child::before {
+  display: none;
+}
+
+.facility-workflow-dialog__timeline-item > span {
+  position: relative;
+  z-index: 1;
+  width: 14px;
+  height: 14px;
+  margin-top: 2px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #34c759;
+  box-shadow: 0 0 0 1px #34c759;
+}
+
+.facility-workflow-dialog__timeline-item > span.is-current {
+  background: #23408e;
+  box-shadow: 0 0 0 1px #23408e;
+}
+
+.facility-workflow-dialog__timeline-item p {
+  margin: 6px 0 0;
+  color: #758197;
+  font-size: 11px;
+}
+
+.facility-workflow-dialog__actions.MuiDialogActions-root {
+  padding: 16px 26px 22px;
+  border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 767px) {
+  .facility-workflow-dialog__content.MuiDialogContent-root {
+    padding: 18px;
+  }
+
+  .facility-workflow-dialog__info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-workflow-dialog__documents-table-wrap {
+    margin-right: -8px;
+    margin-left: -8px;
+  }
+
+  .facility-workflow-dialog__workflow {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-workflow-dialog__workflow > div,
+  .facility-workflow-dialog__workflow > div:first-child,
+  .facility-workflow-dialog__workflow > div:last-child {
+    padding: 18px 0;
+  }
+
+  .facility-workflow-dialog__workflow > div + div {
+    border-top: 1px solid var(--border-color);
+    border-left: 0;
+  }
+}
